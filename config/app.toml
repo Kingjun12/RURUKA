@@ -1,0 +1,25 @@
+app_name = "Ruruka Overlay Agent"
+start_with_windows = false
+click_through_default = true
+always_on_top = true
+fps_active = 30
+fps_idle = 12
+watch_interval_ms = 1000
+scale_per_character = true
+
+[avatar_scale]
+min = 0.10
+max = 2.50
+default = 0.45
+step = 0.05
+
+[chzzk]
+enabled = true
+domain = "chzzk.naver.com"
+required_keyword = "루루카"
+fallback_window_title_scan = true
+
+[performance_budget]
+idle_cpu_percent_max = 2.0
+memory_mb_target_min = 60
+memory_mb_target_max = 150

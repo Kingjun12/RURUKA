@@ -1,0 +1,10 @@
+character_id = "ruruka"
+display_name = "루루카"
+avatar_type = "dot" # dot | model2d | model3d
+avatar_path = "assets/characters/ruruka/avatar/dot"
+default_action = "idle"
+
+[scale]
+default = 0.45
+min = 0.10
+max = 2.50
