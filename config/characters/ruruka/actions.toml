@@ -1,0 +1,27 @@
+[[actions]]
+id = "idle"
+animation = "idle.anim"
+voice_folder = "voices/idle"
+voice_files = ["idle_01.wav", "idle_02.wav"]
+voice_cooldown_ms = 30000
+
+[[actions]]
+id = "walk"
+animation = "walk.anim"
+voice_folder = ""
+voice_files = []
+voice_cooldown_ms = 0
+
+[[actions]]
+id = "greet"
+animation = "greet.anim"
+voice_folder = "voices/greet"
+voice_files = ["greet_01.wav"]
+voice_cooldown_ms = 60000
+
+[[actions]]
+id = "chzzk_alert"
+animation = "react.anim"
+voice_folder = "voices/alert"
+voice_files = ["alert_01.wav"]
+voice_cooldown_ms = 120000
